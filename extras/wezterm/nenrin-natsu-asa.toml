@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2b3026"
+background = "#f0f4eb"
+cursor_fg = "#f0f4eb"
+cursor_bg = "#2b3026"
+cursor_border = "#2b3026"
+selection_fg = "#2b3026"
+selection_bg = "#c7d4b8"
+ansi = ["#2b3026", "#9b3a17", "#4b690f", "#7f5300", "#335f95", "#82456f", "#006c6c", "#a7ae9f"]
+brights = ["#636a5b", "#7e2500", "#385100", "#623f00", "#1c487c", "#6a2f58", "#005353", "#e4e9df"]
+
+[metadata]
+name = "Nenrin natsu-asa"

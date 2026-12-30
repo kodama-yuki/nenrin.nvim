@@ -1,0 +1,13 @@
+[colors]
+foreground = "#352c25"
+background = "#f9f1ea"
+cursor_fg = "#f9f1ea"
+cursor_bg = "#352c25"
+cursor_border = "#352c25"
+selection_fg = "#352c25"
+selection_bg = "#e6c7ba"
+ansi = ["#352c25", "#973f14", "#2a6d49", "#755906", "#395f8f", "#7f486d", "#006c6c", "#b7a89d"]
+brights = ["#736559", "#792b00", "#0c5634", "#5b4400", "#234877", "#673256", "#005353", "#eee5de"]
+
+[metadata]
+name = "Nenrin aki-asa"

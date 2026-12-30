@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e9d9dc"
+background = "#251417"
+cursor_fg = "#251417"
+cursor_bg = "#e9d9dc"
+cursor_border = "#e9d9dc"
+selection_fg = "#e9d9dc"
+selection_bg = "#462b30"
+ansi = ["#2e1c20", "#ea856b", "#94b06b", "#c5a026", "#7aa7e2", "#cf8cb8", "#49b8b8", "#c3b2b5"]
+brights = ["#978387", "#ffa28a", "#adca83", "#dfb947", "#92c0fd", "#eaa5d2", "#65d2d2", "#e9d9dc"]
+
+[metadata]
+name = "Nenrin haru-yoru"

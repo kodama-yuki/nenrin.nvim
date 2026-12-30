@@ -1,0 +1,42 @@
+# nenrin
+
+四季の森の色で作った、Neovim と WezTerm のテーマです。春・夏・秋・冬に、朝（明るい）と夜（暗い）が1つずつ、全部で8つの配色があります。
+
+![8つの配色](images/all.png)
+
+## 使い方
+
+[lazy.nvim](https://github.com/folke/lazy.nvim) の例です。
+
+```lua
+{
+	"kodama-yuki/nenrin.nvim",
+	lazy = false,
+	priority = 1000,
+	config = function()
+		require("nenrin").setup({
+			season = "aki", -- haru / natsu / aki / fuyu
+			transparent = false, -- true にすると、夜だけ背景を塗らない
+		})
+		vim.cmd.colorscheme("nenrin")
+	end,
+}
+```
+
+朝と夜は `:set background=light` と `:set background=dark` で切り替わります。
+`:colorscheme nenrin-haru-asa` のように、季節と時刻を直接選ぶこともできます。
+
+| | 朝 | 夜 |
+|---|---|---|
+| 春 | `nenrin-haru-asa` | `nenrin-haru-yoru` |
+| 夏 | `nenrin-natsu-asa` | `nenrin-natsu-yoru` |
+| 秋 | `nenrin-aki-asa` | `nenrin-aki-yoru` |
+| 冬 | `nenrin-fuyu-asa` | `nenrin-fuyu-yoru` |
+
+lualine は `theme = "nenrin"` で色がそろいます。WezTerm 用の配色は `extras/wezterm/` にあります。
+
+## 色を変える
+
+- `lua/nenrin/palettes.lua`: 色
+- `lua/nenrin/highlights.lua`: どこに何の色を使うか
+- `nvim -l scripts/wezterm.lua`: WezTerm 用の配色を作り直す
