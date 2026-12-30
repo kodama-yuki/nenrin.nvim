@@ -172,6 +172,7 @@ return function(p, transparent)
 		TelescopeSelectionCaret = { fg = p.func, bg = p.bg_visual },
 		TelescopeMatching = { fg = p.func, bold = true },
 		TelescopePromptPrefix = { fg = p.keyword },
+		TelescopePromptCounter = { fg = p.comment },
 		CmpItemAbbr = { fg = p.fg_dim },
 		CmpItemAbbrMatch = { fg = p.func, bold = true },
 		CmpItemAbbrMatchFuzzy = { link = "CmpItemAbbrMatch" },

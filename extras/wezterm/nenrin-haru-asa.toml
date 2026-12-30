@@ -5,9 +5,9 @@ cursor_fg = "#fbefef"
 cursor_bg = "#362a2a"
 cursor_border = "#362a2a"
 selection_fg = "#362a2a"
-selection_bg = "#e8c5c4"
+selection_bg = "#efd4d3"
 ansi = ["#362a2a", "#973f14", "#3e6b34", "#7c5507", "#355f93", "#81466f", "#006c6c", "#baa6a5"]
 brights = ["#776363", "#792b00", "#28541e", "#614100", "#1f487a", "#693058", "#005353", "#f0e4e3"]
 
 [metadata]
-name = "Nenrin haru-asa"
+name = "nenrin-haru-asa"

@@ -5,9 +5,9 @@ cursor_fg = "#26150d"
 cursor_bg = "#e9dbd4"
 cursor_border = "#e9dbd4"
 selection_fg = "#e9dbd4"
-selection_bg = "#452e21"
+selection_bg = "#402a1e"
 ansi = ["#2f1d15", "#ea856b", "#9bae6a", "#dd9239", "#7ca7df", "#cd8db7", "#51b7b7", "#c3b4ad"]
 brights = ["#97857d", "#ffa28a", "#b4c882", "#f8ab55", "#94c0fa", "#e8a6d1", "#6cd1d1", "#e9dbd4"]
 
 [metadata]
-name = "Nenrin aki-yoru"
+name = "nenrin-aki-yoru"

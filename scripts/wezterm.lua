@@ -19,6 +19,6 @@ for name, p in pairs(require("nenrin.palettes")) do
 		"brights = " .. list(9),
 		"",
 		"[metadata]",
-		('name = "Nenrin %s"'):format(name),
+		('name = "nenrin-%s"'):format(name),
 	}, "extras/wezterm/nenrin-" .. name .. ".toml")
 end

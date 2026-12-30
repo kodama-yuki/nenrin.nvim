@@ -22,7 +22,15 @@ end
 
 -- season と background は、省くといまの設定のまま
 function M.load(season, background)
-	M.config.season = season or M.config.season
+	season = season or M.config.season
+	if not require("nenrin.palettes")[season .. "_yoru"] then
+		vim.notify(
+			("nenrin: season は haru / natsu / aki / fuyu のどれかです（いまは %s）"):format(season),
+			vim.log.levels.ERROR
+		)
+		return
+	end
+	M.config.season = season
 
 	vim.g.colors_name = nil -- background を変えたときに、読み込みが二重に走らないようにする
 	if background then
@@ -31,7 +39,7 @@ function M.load(season, background)
 	vim.cmd.highlight("clear")
 	vim.o.termguicolors = true
 
-	local p = assert(M.palette(), "nenrin: season は haru / natsu / aki / fuyu のどれかです")
+	local p = M.palette()
 	local groups = require("nenrin.highlights")(p, M.is_transparent())
 	if M.config.overrides then
 		groups = vim.tbl_extend("force", groups, M.config.overrides(p))

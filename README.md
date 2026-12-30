@@ -35,7 +35,17 @@
 | 秋 | `nenrin-aki-asa` | `nenrin-aki-yoru` |
 | 冬 | `nenrin-fuyu-asa` | `nenrin-fuyu-yoru` |
 
-lualine は `theme = "nenrin"` で色がそろいます。WezTerm 用の配色は `extras/wezterm/` にあります。
+lualine は `theme = "nenrin"` で色がそろいます。
+
+`transparent = true` が効くのは夜だけです。朝は文字の色が濃く、透けた暗い背景では読めないので、いつも背景を塗ります。
+
+### WezTerm
+
+`extras/wezterm/` の `.toml` を `~/.config/wezterm/colors/` に入れて、`wezterm.lua` で名前を選びます。名前は上の表と同じです。
+
+```lua
+config.color_scheme = "nenrin-aki-yoru"
+```
 
 ## 色を変える
 
