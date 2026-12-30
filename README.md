@@ -1,14 +1,27 @@
 # nenrin
 
-四季の森の色で作った、Neovim と WezTerm のテーマです。春・夏・秋・冬に、朝（明るい）と夜（暗い）が1つずつ、全部で8つの配色があります。
+English | [日本語](README.ja.md)
 
-![四季の朝と夜の8配色。上が色のもとにした森の絵、下が実際の Neovim の画面](images/all.webp)
+A Neovim and WezTerm theme in the colors of a forest through the four seasons. Spring, summer, autumn and winter each come in a light morning and a dark night version, eight color schemes in all.
 
-色は、絵から配色を作るツール [eiro](https://github.com/kodama-yuki/eiro) で、それぞれの季節の森の絵から取り出しました。
+![The eight color schemes. Each panel shows the forest picture the colors came from, above a real Neovim screen](images/all.webp)
 
-## 使い方
+*Nenrin* (年輪) is Japanese for the growth rings of a tree. The colors were picked from a picture of the forest in each season with [eiro](https://github.com/kodama-yuki/eiro), a tool that makes color schemes from pictures (its README is in Japanese).
 
-[lazy.nvim](https://github.com/folke/lazy.nvim) の例です。
+## Color schemes
+
+The names are Japanese words for a season and a time of day.
+
+| | Morning, 朝 (*asa*), light | Night, 夜 (*yoru*), dark |
+|---|---|---|
+| Spring, 春 (*haru*) | `nenrin-haru-asa` | `nenrin-haru-yoru` |
+| Summer, 夏 (*natsu*) | `nenrin-natsu-asa` | `nenrin-natsu-yoru` |
+| Autumn, 秋 (*aki*) | `nenrin-aki-asa` | `nenrin-aki-yoru` |
+| Winter, 冬 (*fuyu*) | `nenrin-fuyu-asa` | `nenrin-fuyu-yoru` |
+
+## Usage
+
+With [lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
 {
@@ -18,37 +31,30 @@
 	config = function()
 		require("nenrin").setup({
 			season = "aki", -- haru / natsu / aki / fuyu
-			transparent = false, -- true にすると、夜だけ背景を塗らない
+			transparent = false, -- true leaves the background unpainted, at night only
 		})
 		vim.cmd.colorscheme("nenrin")
 	end,
 }
 ```
 
-朝と夜は `:set background=light` と `:set background=dark` で切り替わります。
-`:colorscheme nenrin-haru-asa` のように、季節と時刻を直接選ぶこともできます。
+Switch between morning and night with `:set background=light` and `:set background=dark`.
+You can also pick a season and time directly, as in `:colorscheme nenrin-haru-asa`.
 
-| | 朝 | 夜 |
-|---|---|---|
-| 春 | `nenrin-haru-asa` | `nenrin-haru-yoru` |
-| 夏 | `nenrin-natsu-asa` | `nenrin-natsu-yoru` |
-| 秋 | `nenrin-aki-asa` | `nenrin-aki-yoru` |
-| 冬 | `nenrin-fuyu-asa` | `nenrin-fuyu-yoru` |
+For lualine, set `theme = "nenrin"` to match.
 
-lualine は `theme = "nenrin"` で色がそろいます。
-
-`transparent = true` が効くのは夜だけです。朝は文字の色が濃く、透けた暗い背景では読めないので、いつも背景を塗ります。
+`transparent = true` only applies at night. The morning schemes use dark text, which would be unreadable over a dark see-through background, so they always paint their own.
 
 ### WezTerm
 
-`extras/wezterm/` の `.toml` を `~/.config/wezterm/colors/` に入れて、`wezterm.lua` で名前を選びます。名前は上の表と同じです。
+Copy the `.toml` files from `extras/wezterm/` into `~/.config/wezterm/colors/`, then choose one by name in `wezterm.lua`. The names are the same as in the table above.
 
 ```lua
 config.color_scheme = "nenrin-aki-yoru"
 ```
 
-## 色を変える
+## Changing the colors
 
-- `lua/nenrin/palettes.lua`: 色
-- `lua/nenrin/highlights.lua`: どこに何の色を使うか
-- `nvim -l scripts/wezterm.lua`: WezTerm 用の配色を作り直す
+- `lua/nenrin/palettes.lua`: the colors
+- `lua/nenrin/highlights.lua`: where each color is used
+- `nvim -l scripts/wezterm.lua`: rebuilds the WezTerm schemes
